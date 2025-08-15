@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free tool to control Ableton Live parameters with mouse wheel. No MIDI controllers needed. Download + tutorial included.">
+    <meta name="keywords" content="ableton live, mouse wheel control, parameter automation, music production, workflow, free tool">
+    <meta property="og:title" content="Mouse Wheel Parameter Control for Ableton Live">
+    <meta property="og:description" content="Control ANY Ableton parameter with your mouse wheel - no MIDI controllers needed!">
+    <title>Free Mouse Wheel Parameter Control for Ableton Live - Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            background: white;
+            border-radius: 10px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .problem {
+            background: #fee;
+            border-left: 4px solid #e74c3c;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 5px;
+        }
+
+        .solution {
+            background: #efe;
+            border-left: 4px solid #27ae60;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-radius: 5px;
+        }
+
+        .demo-video {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .form-section {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .form-section h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .email-form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input[type="email"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .download-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .feature {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .tutorial {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .step-number {
+            background: #667eea;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 3rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .hero {
+                padding: 2rem 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>🎛️ Mouse Wheel Parameter Control</h1>
+            <p>Control ANY Ableton Live parameter with your mouse wheel - no MIDI controllers needed!</p>
+            
+            <div class="demo-video">
+                <h3>See it in action:</h3>
+                <p>🎥 <a href="https://youtube.com/watch?v=YOUR_VIDEO_ID" target="_blank">Watch the full tutorial on YouTube</a></p>
+            </div>
+        </div>
+
+        <!-- Problem/Solution -->
+        <div class="problem">
+            <h3>😤 The Problem</h3>
+            <p>Tired of clicking and dragging every parameter? Buying expensive MIDI controllers? Setting up complex MIDI routing? There's a better way.</p>
+        </div>
+
+        <div class="solution">
+            <h3>✅ The Solution</h3>
+            <p>Three lines of code that convert mouse wheel to arrow keys. Ableton already responds to arrows for selected parameters. Simple. Direct. Effective.</p>
+        </div>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Instant Setup</h3>
+                <p>30 seconds to install. No complex configuration.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <h3>Completely Free</h3>
+                <p>No expensive hardware. No subscription fees.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎯</div>
+                <h3>Any Parameter</h3>
+                <p>Filter cutoff, reverb size, compressor ratio - scroll to control.</p>
+            </div>
+        </div>
+
+        <!-- Email Capture -->
+        <div class="form-section">
+            <h2>Get Your Free Download</h2>
+            <p>Join 500+ Ableton producers getting workflow tips & tools</p>
+            
+            <form class="email-form" id="emailForm">
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                </div>
+                <button type="submit" class="download-btn">
+                    📥 Get Free Download + Bonus Tips
+                </button>
+            </form>
+        </div>
+
+        <!-- Download Section (Hidden initially) -->
+        <div class="form-section hidden" id="downloadSection">
+            <h2>🎉 Thanks! Check your email for bonus content.</h2>
+            <p>Your download is ready:</p>
+            <a href="https://github.com/yourusername/ableton-live-mousewheel-parameter-control/releases/download/v1.0/MouseWheelControl.exe" class="download-btn" style="display: inline-block; text-decoration: none; margin-top: 1rem;">
+                ⬇️ Download MouseWheelControl.exe
+            </a>
+        </div>
+
+        <!-- Tutorial -->
+        <div class="tutorial">
+            <h2>Quick Setup Guide</h2>
+            
+            <div class="step">
+                <div class="step-number">1</div>
+                <div>
+                    <h4>Download & Run</h4>
+                    <p>Get the .exe file above. Right-click → Properties → Compatibility → "Run as administrator"</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <div>
+                    <h4>Test It</h4>
+                    <p>Open Ableton, click any parameter knob so it's selected, scroll your mouse wheel</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <div>
+                    <h4>Toggle Control</h4>
+                    <p>Press F9 to turn wheel control on/off when you need normal scrolling</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Made for the Ableton community | <a href="https://github.com/yourusername" style="color: white;">View on GitHub</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('emailForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            
+            // Here you would typically send to your email service
+            // For now, we'll simulate success
+            
+            // Hide form, show download
+            document.querySelector('.form-section').classList.add('hidden');
+            document.getElementById('downloadSection').classList.remove('hidden');
+            
+            // In production, integrate with:
+            // - Formspree: https://formspree.io/
+            // - Netlify Forms
+            // - ConvertKit API
+            // - Mailchimp API
+            
+            console.log('Email captured:', email);
+        });
+    </script>
+</body>
+</html>
